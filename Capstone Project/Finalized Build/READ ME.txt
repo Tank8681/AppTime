@@ -1,0 +1,7 @@
+Thank you for using my program!
+
+ProcessTrackerAlwaysRunning is exactly what it says. Please launch this when you turn on your computer.
+
+Once the file is running it will show a red square in the system tray.
+
+To view the data that has been recorded run AppTime.exe!
